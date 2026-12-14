@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 / Privacy Policy — 올빼미 습관 (Owl Habit)</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #161a22;
+      --border: #262c38;
+      --text: #f3f6fc;
+      --muted: #939fb3;
+      --accent: #6ee7b7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(110, 231, 183, 0.14);
+      border: 1px solid rgba(110, 231, 183, 0.35);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.4px; }
+    .meta { color: var(--muted); font-size: 13.5px; }
+    .tabs { display: flex; gap: 8px; margin: 20px 0 24px; }
+    .tab-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 16px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: rgba(110, 231, 183, 0.16);
+      border-color: rgba(110, 231, 183, 0.65);
+      color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 12px; font-size: 18px; color: var(--accent); }
+    p, li { color: #d6deec; font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 6px; }
+    code {
+      background: #1d222d;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--accent);
+    }
+    .hidden { display: none; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 12.5px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">100% Offline · Zero Data Collection</div>
+    <h1>올빼미 습관 (Owl Habit) 개인정보처리방침</h1>
+    <div class="meta">Package ID: <code>kr.atmlab.owlhabit</code> · 시행일 / Effective Date: 2026-12-14</div>
+
+    <div class="tabs">
+      <button class="tab-btn active" id="btn-ko" onclick="setLang('ko')">한국어</button>
+      <button class="tab-btn" id="btn-en" onclick="setLang('en')">English</button>
+      <button class="tab-btn" id="btn-all" onclick="setLang('all')">한/영 함께 보기</button>
+    </div>
+
+    <section id="sec-ko">
+      <div class="card">
+        <h2>1. 수집하는 개인정보 항목</h2>
+        <p><strong>올빼미 습관(Owl Habit)</strong>은 회원가입, 로그인, 외부 서버 연동이 전혀 없는 100% 오프라인 로컬 앱입니다.</p>
+        <ul>
+          <li>이용자의 이름, 이메일, 전화번호, 위치정보, 기기 식별자 등 <strong>어떠한 개인정보도 수집하지 않습니다.</strong></li>
+          <li>네트워크(인터넷) 권한을 사용하지 않으며 외부 서버로 데이터를 전송하지 않습니다.</li>
+          <li>외부 분석 도구(Analytics)나 추적 SDK를 포함하지 않습니다.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>2. 기기 내부(로컬) 저장 정보 및 삭제 방법</h2>
+        <p>습관 목록, 체크 기록, 설정값(하루 마감 시간, 언어, 테마 색상 등)은 오직 이용자의 기기 내부 저장소(<code>SharedPreferences</code>)에만 저장됩니다.</p>
+        <ul>
+          <li>앱 내 <strong>[설정 → 체크 기록만 초기화]</strong>를 통해 언제든 체크 기록을 즉시 삭제할 수 있습니다.</li>
+          <li>앱을 기기에서 삭제(언인스톨)하면 모든 로컬 데이터가 함께 완전히 제거됩니다.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>3. 문의처</h2>
+        <p>이메일: <code>atmlab.studio@gmail.com</code> (개발자: ATM Lab)</p>
+      </div>
+    </section>
+
+    <section id="sec-en" class="hidden">
+      <div class="card">
+        <h2>1. Information We Collect</h2>
+        <p><strong>Owl Habit</strong> (<code>kr.atmlab.owlhabit</code>) is a 100% offline habit tracker with no accounts, no sign-in, and no backend servers.</p>
+        <ul>
+          <li>We do <strong>not collect, store, or transmit any personal information</strong>.</li>
+          <li>The app requests no internet permission and never sends data off your device.</li>
+          <li>No third-party analytics or tracking SDKs are included.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>2. On-Device Storage &amp; Data Deletion</h2>
+        <p>Your habits, check logs, and preferences are stored exclusively on your device via local storage (<code>SharedPreferences</code>). You can erase history inside <strong>Settings → Clear Check History</strong> or uninstall the app to remove all data permanently.</p>
+      </div>
+      <div class="card">
+        <h2>3. Contact</h2>
+        <p>Email: <code>atmlab.studio@gmail.com</code> (Developer: ATM Lab)</p>
+      </div>
+    </section>
+
+    <footer>© 2026 ATM Lab — Owl Habit (올빼미 습관). All rights reserved.</footer>
+  </div>
+  <script>
+    function setLang(mode) {
+      const ko = document.getElementById('sec-ko');
+      const en = document.getElementById('sec-en');
+      document.getElementById('btn-ko').classList.toggle('active', mode === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', mode === 'en');
+      document.getElementById('btn-all').classList.toggle('active', mode === 'all');
+      ko.classList.toggle('hidden', mode === 'en');
+      en.classList.toggle('hidden', mode === 'ko');
+    }
+  </script>
+</body>
+</html>
