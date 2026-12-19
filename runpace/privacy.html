@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RunPace 개인정보처리방침 / Privacy Policy — ATM Lab</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #00e676;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 28px 18px 60px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    h1 { font-size: 1.75rem; margin-bottom: 6px; }
+    .sub { color: var(--accent); font-weight: 700; font-size: 0.92rem; margin-bottom: 24px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 1.1rem; margin: 0 0 10px; color: var(--accent); }
+    p, li { color: #cbd5e1; font-size: 0.95rem; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    .en { margin-top: 36px; border-top: 1px solid var(--border); padding-top: 28px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>RunPace 개인정보처리방침</h1>
+    <div class="sub">ATM Lab · 100% 기기 내 처리(서버 없음) · 최종 업데이트: 2026-12-19</div>
+
+    <div class="card">
+      <h2>1. 수집 및 서버 전송 여부</h2>
+      <p><strong>RunPace</strong>(패키지명: <code>kr.atmlab.runpace</code>)는 회원가입이나 로그인을 요구하지 않으며, 사용자의 개인정보 및 건강 데이터를 외부 서버로 전송하거나 제3자에게 제공·판매하지 않습니다.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Google Health Connect 권한 및 이용 목적</h2>
+      <p>RunPace는 사용자가 명시적으로 허용한 경우에 한하여 아래 4종의 읽기 전용 Health Connect 데이터에 접근하며, 모든 연산은 100% 사용자 기기 내부에서만 수행됩니다.</p>
+      <ul>
+        <li><strong>운동 세션 (READ_EXERCISE)</strong>: 러닝 및 사이클 기록 목록, 운동 시간, 날짜 표시</li>
+        <li><strong>이동 거리 (READ_DISTANCE)</strong>: 세션별 거리, 월간 누적 거리, 평균 페이스 및 러닝화 누적 마일리지 계산</li>
+        <li><strong>심박수 (READ_HEART_RATE)</strong>: 운동 중 평균 심박수 표시 및 인증샷 스튜디오 메트릭 렌더링</li>
+        <li><strong>활동 칼로리 (READ_ACTIVE_CALORIES_BURNED)</strong>: 소모 칼로리 표시 및 개인 최고 기록(PB) 산출</li>
+      </ul>
+      <p>Health Connect에서 수신한 정보의 사용은 제한적 사용 요구사항을 포함하여 <a href="https://support.google.com/googleplay/android-developer/answer/13823015" target="_blank" rel="noopener">Health Connect 권한 정책</a>을 준수합니다.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. 기기 내 로컬 저장 및 삭제</h2>
+      <p>사용자가 직접 등록한 러닝화 목록, 신발별 배정 기록, 개인 최고 기록 요약, 커스텀 워터마크 및 해시태그 설정은 기기 내부 저장소(SharedPreferences)에만 보관되며, <code>android:allowBackup="false"</code> 설정으로 자동 클라우드 백업에서 제외됩니다. 앱을 삭제하면 모든 로컬 데이터가 영구 삭제됩니다.</p>
+      <p>사용자는 안드로이드 기기의 <strong>설정 → Health Connect</strong> 메뉴에서 언제든지 RunPace의 읽기 권한을 철회할 수 있습니다.</p>
+    </div>
+
+    <div class="card">
+      <h2>4. 아동 개인정보 보호 및 문의</h2>
+      <p>RunPace는 만 13세 미만 아동을 대상으로 하지 않으며, 어떠한 아동의 개인정보도 수집하지 않습니다.</p>
+      <p>문의: <strong>ATM Lab</strong> (<a href="mailto:atmlab.studio@gmail.com">atmlab.studio@gmail.com</a>)</p>
+    </div>
+
+    <div class="en">
+      <h1>RunPace Privacy Policy</h1>
+      <div class="sub">ATM Lab · 100% On-Device Processing (No Server) · Updated: 2026-12-19</div>
+
+      <div class="card">
+        <h2>1. Zero Server Collection</h2>
+        <p><strong>RunPace</strong> (<code>kr.atmlab.runpace</code>) requires no account or login and does not transmit, store, sell, or share any personal or health data with external servers or third parties.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Google Health Connect Permissions</h2>
+        <p>Only after explicit user consent, RunPace requests read-only access to the following Health Connect data strictly on-device:</p>
+        <ul>
+          <li><strong>Exercise (READ_EXERCISE)</strong>: Display running and cycling workout sessions and durations.</li>
+          <li><strong>Distance (READ_DISTANCE)</strong>: Compute session distance, monthly totals, average pace, and shoe mileage.</li>
+          <li><strong>Heart Rate (READ_HEART_RATE)</strong>: Display average heart rate in workout logs and photo studio overlays.</li>
+          <li><strong>Active Calories Burned (READ_ACTIVE_CALORIES_BURNED)</strong>: Display active calories and personal bests (PB).</li>
+        </ul>
+        <p>The use of information received from Health Connect adheres to the Health Connect Permissions policy, including the Limited Use requirements.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Local Storage, Revocation & Contact</h2>
+        <p>User-created shoe lists, shoe-to-session assignments, PB summaries, custom watermark, and hashtag preferences are stored solely in local device storage with <code>android:allowBackup="false"</code>. Uninstalling the app permanently deletes all local data. You may revoke Health Connect permissions at any time in Android Settings → Health Connect.</p>
+        <p>Contact: <strong>ATM Lab</strong> (<a href="mailto:atmlab.studio@gmail.com">atmlab.studio@gmail.com</a>)</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
